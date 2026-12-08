@@ -1,0 +1,42 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Empaquetado y distribución
+build/
+dist/
+*.egg-info/
+
+# Bases de datos locales (SQLite) e instancia de Flask
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# Variables de entorno y configuración local
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editores, IDEs y sistema operativo
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
