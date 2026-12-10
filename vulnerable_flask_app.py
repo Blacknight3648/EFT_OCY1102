@@ -37,7 +37,7 @@ def index():
         </html>
     ''')
 
-
+## Vulnerabilidad en el login por inyeccion SQL
 @app.route('/login', methods=['GET', 'POST'])
 def login():
     if request.method == 'POST':
@@ -118,6 +118,7 @@ def login():
     ''')
 
 
+## ruta vulnerable para un ataque CSRF
 @app.route('/dashboard')
 def dashboard():
     if 'user_id' not in session:
@@ -159,7 +160,7 @@ def dashboard():
         </html>
     ''', user_id=user_id, comments=comments)
 
-
+## Vulnerabilidad XSS
 @app.route('/submit_comment', methods=['POST'])
 def submit_comment():
     if 'user_id' not in session:

