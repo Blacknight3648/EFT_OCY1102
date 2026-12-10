@@ -19,6 +19,7 @@ dist/
 *.egg-info/
 
 # Bases de datos locales (SQLite) e instancia de Flask
+example.db
 *.db
 *.sqlite
 *.sqlite3
